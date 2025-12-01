@@ -115,7 +115,7 @@ Le richieste di sicurezza nella fase di login sono:
 
 # Analisi del problema
 
-_Questa è la parte a cavallo tra un'idea e l'inizio della progettazione del sistema informativo. Non siete tenuti a fornirci un'analisi del problema, da committenti. In certi casi, il nostro team di sviluppo avrà preferenze nelle scelte tecnologiche. In altri casi esisterà già una base di codice sulla quale lavorare._
+_Questa è la parte a cavallo tra un'idea e l'inizio della progettazione del sistema informativo. Non siete tenuti a fornirci un'analisi del problema, da committenti. In certi casi il nostro team di sviluppo avrà preferenze nell'impostarli. In altri casi esisterà già una base di codice sulla quale continuare a lavorare._
 
 ## Casi d'uso
 
@@ -145,7 +145,7 @@ _I permessi sono come stati associati agli attori: se un'attore ha diritto ad un
 
 ### Wireframes
 
-_Uno wireframe è un semplice disegno dove viene concettualizzata l'interfaccia grafica che viene presentata agli utenti. Qui siete invitati ad inserire schemi sui viste (ciò che si vede), componenti (bottoni, etichette, icone, menù, liste...), transizioni (rimandi da vista a vista) ed eventi (click dell'utente, scatto di un'orario). Date uno sguardo a [https://component.gallery](https://component.gallery/) per ravvisare i componenti più comuni e la terminologia associata. Inoltre, se richiedete dei componenti su misura per voi, questo è il momento di schematizzarli!_
+_Uno wireframe è un semplice disegno dove viene concettualizzata l'interfaccia grafica che viene presentata agli utenti. Qui siete invitati ad inserire schemi sui viste (ciò che si vede), componenti (bottoni, etichette, icone, menù, liste...), transizioni (rimandi da vista a vista) ed eventi (click dell'utente, scatto di un'orario). Date uno sguardo a [https://component.gallery](https://component.gallery/) per ravvisare i componenti più comuni e la terminologia associata. Inoltre, se richiedete dei componenti su misura per voi, questo è il momento di schematizzarli! Per questioni di uniformità chiediamo di salvare le immagini in `res/` e di scrivere i nomi dei file in minuscolo, senza simboli o spazi._
 
 ![](./res/wireframe.png)
 
@@ -185,15 +185,15 @@ _Qui si rende chiara la dinamica di amministrazione dell'utenza quando il proget
 
 ## Questioni legali
 
-**Diritti d'autore:** L'accordo sui diritti d'autore del progetto segue...
+**Diritti d'autore:** l'accordo sui diritti d'autore del progetto segue...
 
-**SLA:** Si dovrà rispettare il Service Level Agreement con tempi di risposta dell'ordine di...
+**SLA:** si dovrà rispettare il Service Level Agreement con tempi di risposta dell'ordine di...
 
-**DMCA:** In conformità con il Digital Millennium Copyright Act...
+**DMCA:** in conformità con il Digital Millennium Copyright Act...
 
-**EULA:** L'accordo di licenza con l'utente finale sarà...
+**EULA:** l'accordo di licenza con l'utente finale sarà...
 
-**GDPR:** Per rispettare la General Data Protection Regulation...
+**GDPR:** per rispettare la General Data Protection Regulation...
 
 ---
 
