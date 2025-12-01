@@ -1,0 +1,14 @@
+{
+    "triggerTaskOnSave.tasks": {
+        "make": [
+            "*.md"
+        ]
+	},
+	"cSpell.words": [
+		"burocriptico",
+		"Freemium",
+		"TOTP",
+		"wireframe",
+		"Wireframes"
+	]
+}
